@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This is a test repository designed for experimentation and learning. It serves as a sandbox environment for testing new features, workflows, and development practices.
+This repository will be used to create, run, and validate tests. It is also designed for experimentation and learning, serving as a sandbox environment for testing new features, workflows, and development practices.
 
 ## Description
 
