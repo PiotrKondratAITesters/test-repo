@@ -19,3 +19,7 @@ To get started with this repository, clone it and explore the available resource
 ## License
 
 This project is open source and available for use and modification.
+
+## DOPA
+
+This section is reserved for DOPA-related tests and documentation.
